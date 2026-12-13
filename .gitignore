@@ -1,0 +1,3 @@
+# PDFs and other data files are shared separately, not committed
+data/
+__pycache__/

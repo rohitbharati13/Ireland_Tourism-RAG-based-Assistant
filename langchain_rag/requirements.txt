@@ -1,0 +1,6 @@
+# LangChain version of the assistant. Install with:
+#   python -m pip install -r langchain_rag/requirements.txt
+# More packages are added as each stage is built.
+langchain-core>=1.0
+pdfplumber>=0.11
+pandas>=2.0
